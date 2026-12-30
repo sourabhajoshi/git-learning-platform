@@ -1,4 +1,4 @@
-# Git & GitHub
+# Git & GitHub.  
 A practical reference guide covering Git fundamentals, daily Git commands, important Git features, GitHub collaboration, CI/CD basics, and real-time developer workflows.
 
 ---
